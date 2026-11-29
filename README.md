@@ -3,12 +3,14 @@
 **AWS Campus to Cloud Hackathon | Techfest, IIT Bombay**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-AWS%20Amplify-success?style=for-the-badge&logo=amazonaws)](https://prod.d17hrm0fnssbqy.amplifyapp.com)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Watch%20(2m%2047s)-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/drive/folders/1qzzuuCM1QnCOK73hIpYc7v3hp1_C9DN6?usp=sharing)
 [![API Gateway](https://img.shields.io/badge/API%20Gateway-Live%20v2%20HTTP%20API-blue?style=for-the-badge&logo=amazonapigateway)](https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com/audit)
 [![Unit Tests](https://img.shields.io/badge/Unit%20Tests-11%20Passed%20(100%25)-emerald?style=for-the-badge&logo=node.js)](https://github.com)
 [![AWS Architecture](https://img.shields.io/badge/AWS-100%25%20Free%20Tier%20Friendly-orange?style=for-the-badge&logo=amazon-aws)](https://aws.amazon.com)
 [![Budget Alert](https://img.shields.io/badge/AWS%20Budget-$5%20Active%20Cap-teal?style=for-the-badge&logo=amazon-aws)](https://aws.amazon.com)
 
 > 🌐 **Live Public Web App:** [https://prod.d17hrm0fnssbqy.amplifyapp.com](https://prod.d17hrm0fnssbqy.amplifyapp.com)  
+> 🎥 **Demo Video & Hackathon Submission Folder (Google Drive):** [Watch `Demo_Video.mp4` (2m 47s, 1080p Captioned) & View Round 1 Deliverables](https://drive.google.com/drive/folders/1qzzuuCM1QnCOK73hIpYc7v3hp1_C9DN6?usp=sharing)  
 > ⚡ **Live API Gateway Endpoint:** `https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com`  
 > 📄 **Interactive Printable Demo Bill:** [Mumbai Multi-Specialty Hospital Bill (A4 PDF)](https://prod.d17hrm0fnssbqy.amplifyapp.com/samples/sample_mumbai_hospital_bill.html)
 

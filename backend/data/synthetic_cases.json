@@ -1,0 +1,284 @@
+[
+  {
+    "id": "case-mumbai-dengue-surgery",
+    "name": "Case A: Mumbai Multi-Specialty Dengue / Laparoscopy Bill",
+    "badge": "Synthetic Demo Data — No Real PII",
+    "patientName": "Rahul S. Mehta (Synthetic Profile)",
+    "hospitalName": "Apex Multispecialty Hospital, Andheri West, Mumbai",
+    "billNumber": "APX-MUM-2024-8921",
+    "admissionDate": "2024-10-12",
+    "dischargeDate": "2024-10-16",
+    "durationDays": 4,
+    "roomCategory": "Single Deluxe AC",
+    "totalBilledAmount": 148500,
+    "policyDetails": {
+      "insurerName": "Star Health & Allied Insurance (Synthetic)",
+      "tpaName": "Medi Assist TPA Pvt Ltd",
+      "policyNumber": "SYN-POL-9912048",
+      "sumInsured": 500000,
+      "roomRentLimitPerDay": 5000,
+      "coPayPercentage": 0
+    },
+    "billedRoomRentPerDay": 7500,
+    "lineItems": [
+      {
+        "id": "li-01",
+        "category": "Room & Nursing",
+        "description": "Room Charges - Single Deluxe AC (4 days @ ₹7,500/day)",
+        "quantity": 4,
+        "unitPrice": 7500,
+        "amount": 30000,
+        "department": "Inpatient Ward"
+      },
+      {
+        "id": "li-02",
+        "category": "Administrative",
+        "description": "Hospital Inpatient Admission Fee & Registration Charges",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "amount": 2500,
+        "department": "Billing / Front Desk"
+      },
+      {
+        "id": "li-03",
+        "category": "Documentation",
+        "description": "Medical Records Department (MRD) Documentation & File Fee",
+        "quantity": 1,
+        "unitPrice": 1800,
+        "amount": 1800,
+        "department": "Medical Records"
+      },
+      {
+        "id": "li-04",
+        "category": "Doctor Fees",
+        "description": "RMO (Resident Medical Officer) Daily Visit Charges (4 days @ ₹1,500)",
+        "quantity": 4,
+        "unitPrice": 1500,
+        "amount": 6000,
+        "department": "Duty Doctor"
+      },
+      {
+        "id": "li-05",
+        "category": "Doctor Fees",
+        "description": "Treating Physician & Surgeon Daily Consultation Visits",
+        "quantity": 4,
+        "unitPrice": 4500,
+        "amount": 18000,
+        "department": "Consultant Doctors"
+      },
+      {
+        "id": "li-06",
+        "category": "Procedure & OT",
+        "description": "Operation Theatre & Laparoscopic Procedure Suite Charges",
+        "quantity": 1,
+        "unitPrice": 42000,
+        "amount": 42000,
+        "department": "Surgery"
+      },
+      {
+        "id": "li-07",
+        "category": "Procedure & OT",
+        "description": "Senior Anesthesiologist Professional Fee",
+        "quantity": 1,
+        "unitPrice": 12000,
+        "amount": 12000,
+        "department": "Anesthesia"
+      },
+      {
+        "id": "li-08",
+        "category": "Consumables",
+        "description": "Sterile Surgical Gloves (6 pairs billed separately in OT)",
+        "quantity": 6,
+        "unitPrice": 400,
+        "amount": 2400,
+        "department": "Operation Theatre"
+      },
+      {
+        "id": "li-09",
+        "category": "Personal / Hospitality",
+        "description": "Attendant Food & Guest Meals (Special Cafeteria Diet)",
+        "quantity": 1,
+        "unitPrice": 3600,
+        "amount": 3600,
+        "department": "Dietary"
+      },
+      {
+        "id": "li-10",
+        "category": "Hospital Overhead",
+        "description": "Infection Control / Room Sanitization Surcharge",
+        "quantity": 1,
+        "unitPrice": 4500,
+        "amount": 4500,
+        "department": "Housekeeping"
+      },
+      {
+        "id": "li-11",
+        "category": "Personal / Hospitality",
+        "description": "Patient Welcome Admission Kit (Toiletry & Personal Amenities)",
+        "quantity": 1,
+        "unitPrice": 1200,
+        "amount": 1200,
+        "department": "Admission Desk"
+      },
+      {
+        "id": "li-12",
+        "category": "Pharmacy",
+        "description": "Prescription Inpatient Antibiotics, IV Fluids & Paracetamol Infusions",
+        "quantity": 1,
+        "unitPrice": 16500,
+        "amount": 16500,
+        "department": "Pharmacy"
+      },
+      {
+        "id": "li-13",
+        "category": "Diagnostics",
+        "description": "Pathology Investigations (Dengue NS1 Antigen, Platelet Counts, CBC, LFT)",
+        "quantity": 1,
+        "unitPrice": 8000,
+        "amount": 8000,
+        "department": "Laboratory"
+      }
+    ]
+  },
+  {
+    "id": "case-cardiac-tpa-partial",
+    "name": "Case B: Bengaluru Cardiac / Orthopedic Cashless TPA Partial Approval",
+    "badge": "Synthetic Demo Data — No Real PII",
+    "patientName": "Priya K. Sharma (Synthetic Profile)",
+    "hospitalName": "CareWell Heart & Orthopedic Institute, Whitefield, Bengaluru",
+    "billNumber": "CWH-BLR-2024-4410",
+    "admissionDate": "2024-11-04",
+    "dischargeDate": "2024-11-07",
+    "durationDays": 3,
+    "roomCategory": "Single Private AC",
+    "totalBilledAmount": 285000,
+    "policyDetails": {
+      "insurerName": "HDFC ERGO General Insurance (Synthetic)",
+      "tpaName": "Paramount Health Services & Insurance TPA",
+      "policyNumber": "SYN-POL-8830192",
+      "sumInsured": 1000000,
+      "roomRentLimitPerDay": 8000,
+      "coPayPercentage": 0
+    },
+    "billedRoomRentPerDay": 7000,
+    "lineItems": [
+      {
+        "id": "li-b01",
+        "category": "Room & Nursing",
+        "description": "Room Charges - Single Private AC (3 days @ ₹7,000/day)",
+        "quantity": 3,
+        "unitPrice": 7000,
+        "amount": 21000,
+        "department": "Inpatient Ward"
+      },
+      {
+        "id": "li-b02",
+        "category": "Procedure & OT",
+        "description": "Primary Surgical Procedure / Interventional Angioplasty Package",
+        "quantity": 1,
+        "unitPrice": 140000,
+        "amount": 140000,
+        "department": "Cath Lab / OT"
+      },
+      {
+        "id": "li-b03",
+        "category": "Doctor Fees",
+        "description": "Chief Cardiologist & Interventional Surgical Fees",
+        "quantity": 1,
+        "unitPrice": 45000,
+        "amount": 45000,
+        "department": "Consultant Doctors"
+      },
+      {
+        "id": "li-b04",
+        "category": "Consumables",
+        "description": "OT Scrub Suits, Gowns & Surgical Drapes Billed Separately",
+        "quantity": 1,
+        "unitPrice": 5500,
+        "amount": 5500,
+        "department": "Operation Theatre"
+      },
+      {
+        "id": "li-b05",
+        "category": "Consumables",
+        "description": "Electrosurgical Diathermy Grounding Cautery Plate",
+        "quantity": 1,
+        "unitPrice": 3200,
+        "amount": 3200,
+        "department": "Operation Theatre"
+      },
+      {
+        "id": "li-b06",
+        "category": "Hospital Overhead",
+        "description": "Central Instrument Autoclave & CSSD Sterilization Charge",
+        "quantity": 1,
+        "unitPrice": 4800,
+        "amount": 4800,
+        "department": "CSSD"
+      },
+      {
+        "id": "li-b07",
+        "category": "Pharmacy",
+        "description": "Pre-operative Topical Betadine Antiseptic Solution in OT",
+        "quantity": 1,
+        "unitPrice": 1800,
+        "amount": 1800,
+        "department": "Pharmacy"
+      },
+      {
+        "id": "li-b08",
+        "category": "Administrative",
+        "description": "Hospital Administrative Overhead & Discharge Processing Fee",
+        "quantity": 1,
+        "unitPrice": 3500,
+        "amount": 3500,
+        "department": "Billing / Admin"
+      },
+      {
+        "id": "li-b09",
+        "category": "Administrative",
+        "description": "Cashless TPA Desk Coordination & Insurance Handling Fee",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "amount": 2500,
+        "department": "TPA Desk"
+      },
+      {
+        "id": "li-b10",
+        "category": "Hospital Overhead",
+        "description": "Bio-Medical Waste Disposal & Handling Fee",
+        "quantity": 1,
+        "unitPrice": 1900,
+        "amount": 1900,
+        "department": "Housekeeping"
+      },
+      {
+        "id": "li-b11",
+        "category": "Diagnostics",
+        "description": "Pre-op Complete Blood Count & Coagulation Profile (Repeated 2x unindicated)",
+        "quantity": 2,
+        "unitPrice": 1900,
+        "amount": 3800,
+        "department": "Pathology"
+      },
+      {
+        "id": "li-b12",
+        "category": "Implants & Devices",
+        "description": "Coronary Drug-Eluting Stent (NPPA Capped Price)",
+        "quantity": 1,
+        "unitPrice": 34000,
+        "amount": 34000,
+        "department": "Cath Lab"
+      },
+      {
+        "id": "li-b13",
+        "category": "Pharmacy",
+        "description": "Prescription Post-Procedure Cardiac Anticoagulants & Statins",
+        "quantity": 1,
+        "unitPrice": 18000,
+        "amount": 18000,
+        "department": "Pharmacy"
+      }
+    ]
+  }
+]

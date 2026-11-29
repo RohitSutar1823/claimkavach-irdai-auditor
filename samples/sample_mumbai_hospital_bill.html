@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Multispecialty Hospital - Inpatient Discharge Bill (Synthetic Demo)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1e293b;
+    }
+    body {
+      background-color: #f1f5f9;
+      padding: 24px;
+    }
+    .print-controls {
+      max-width: 820px;
+      margin: 0 auto 16px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e293b;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: #fff;
+    }
+    .print-controls button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+    .print-controls button:hover {
+      background: #1d4ed8;
+    }
+    .watermark-banner {
+      background-color: #fef3c7;
+      border: 1px dashed #d97706;
+      color: #92400e;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .bill-container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      border: 1px solid #e2e8f0;
+      position: relative;
+    }
+    .hospital-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+    }
+    .hospital-name {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.5px;
+    }
+    .hospital-subtitle {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+    .bill-title-box {
+      text-align: right;
+    }
+    .bill-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .bill-meta {
+      font-size: 12px;
+      color: #475569;
+      margin-top: 4px;
+    }
+    .patient-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      background: #f8fafc;
+      padding: 14px 18px;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 20px;
+      font-size: 12.5px;
+    }
+    .patient-grid div span.label {
+      color: #64748b;
+      font-weight: 500;
+      display: inline-block;
+      width: 140px;
+    }
+    .patient-grid div span.val {
+      color: #0f172a;
+      font-weight: 600;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      font-size: 12px;
+    }
+    th {
+      background: #f1f5f9;
+      color: #334155;
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 8px;
+      border-top: 1px solid #cbd5e1;
+      border-bottom: 2px solid #94a3b8;
+    }
+    td {
+      padding: 9px 8px;
+      border-bottom: 1px solid #e2e8f0;
+      color: #1e293b;
+    }
+    tr:nth-child(even) td {
+      background: #fafafa;
+    }
+    .text-right {
+      text-align: right;
+    }
+    .text-center {
+      text-align: center;
+    }
+    .totals-box {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 20px;
+    }
+    .totals-table {
+      width: 320px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .totals-table div {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 14px;
+      font-size: 13px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .totals-table div.grand-total {
+      background: #0f172a;
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      border-bottom: none;
+    }
+    .totals-table div.grand-total span {
+      color: #fff;
+    }
+    .notes-section {
+      font-size: 11px;
+      color: #64748b;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 12px;
+      line-height: 1.5;
+    }
+    .footer-signatures {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 36px;
+      font-size: 12px;
+      color: #334155;
+    }
+    .sign-box {
+      text-align: center;
+      width: 180px;
+      border-top: 1px solid #94a3b8;
+      padding-top: 6px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .print-controls {
+        display: none !important;
+      }
+      .bill-container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-controls">
+    <div>
+      <strong>Techfest Hackathon Synthetic Hospital Invoice</strong> (Case A - ₹1,48,500)
+      <div style="font-size: 12px; color: #94a3b8; margin-top: 2px;">Print this page as PDF to test live drag-and-drop document upload in ClaimKavach.</div>
+    </div>
+    <button onclick="window.print()">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+        <path d="M2.5 8a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"/>
+        <path d="M5 1a2 2 0 0 0-2 2v2H2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1v1a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-1h1a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1V3a2 2 0 0 0-2-2H5zM4 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2H4V3zm1 5a2 2 0 0 0-2 2v1H2a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v-1a2 2 0 0 0-2-2H5zm7 2v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1z"/>
+      </svg>
+      Print to PDF / Save as PDF
+    </button>
+  </div>
+
+  <div class="bill-container">
+    <div class="watermark-banner">
+      ⚠️ SYNTHETIC DEMO BILL — NO REAL PII — FOR AWS CAMPUS TO CLOUD HACKATHON TESTING ONLY
+    </div>
+
+    <div class="hospital-header">
+      <div>
+        <div class="hospital-name">APEX MULTISPECIALTY HOSPITAL</div>
+        <div class="hospital-subtitle">
+          S.V. Road, Andheri West, Mumbai, Maharashtra - 400053<br>
+          NABH & NABL Accredited | GSTIN: 27AABCA9128P1Z8<br>
+          24x7 Emergency: +91 22 2673 0000 | billing@apexmultispecialty.org
+        </div>
+      </div>
+      <div class="bill-title-box">
+        <div class="bill-title">FINAL INPATIENT BILL</div>
+        <div class="bill-meta"><strong>Bill No:</strong> APX-MUM-2024-8921</div>
+        <div class="bill-meta"><strong>Date:</strong> 16-Oct-2024 04:30 PM</div>
+      </div>
+    </div>
+
+    <div class="patient-grid">
+      <div>
+        <div><span class="label">Patient Name:</span> <span class="val">Mr. Rahul S. Mehta</span></div>
+        <div><span class="label">Age / Gender:</span> <span class="val">36 Yrs / Male</span></div>
+        <div><span class="label">UHID / Patient ID:</span> <span class="val">APX-UHID-98124</span></div>
+        <div><span class="label">IPD Admission No:</span> <span class="val">IPD-2024-5519</span></div>
+        <div><span class="label">Ward / Bed Category:</span> <span class="val">Single Deluxe AC (Bed 402)</span></div>
+      </div>
+      <div>
+        <div><span class="label">Admission Date:</span> <span class="val">12-Oct-2024 10:30 AM</span></div>
+        <div><span class="label">Discharge Date:</span> <span class="val">16-Oct-2024 04:00 PM (4 Days)</span></div>
+        <div><span class="label">Treating Doctor:</span> <span class="val">Dr. A. K. Joshi (MS, Lap. Surg)</span></div>
+        <div><span class="label">Insurance / TPA:</span> <span class="val">Star Health / Medi Assist TPA</span></div>
+        <div><span class="label">Policy Number:</span> <span class="val">SYN-POL-9912048</span></div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 32px;" class="text-center">#</th>
+          <th>Item / Service Description</th>
+          <th style="width: 130px;">Category</th>
+          <th style="width: 45px;" class="text-center">Qty</th>
+          <th style="width: 90px;" class="text-right">Rate (₹)</th>
+          <th style="width: 100px;" class="text-right">Amount (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="text-center">1</td>
+          <td>Room Charges - Single Deluxe AC (4 days @ ₹7,500/day)</td>
+          <td>Inpatient Ward</td>
+          <td class="text-center">4</td>
+          <td class="text-right">7,500.00</td>
+          <td class="text-right">30,000.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">2</td>
+          <td>Hospital Inpatient Admission Fee & Registration Charges</td>
+          <td>Administration</td>
+          <td class="text-center">1</td>
+          <td class="text-right">2,500.00</td>
+          <td class="text-right">2,500.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">3</td>
+          <td>Medical Records Department (MRD) Documentation & File Fee</td>
+          <td>Medical Records</td>
+          <td class="text-center">1</td>
+          <td class="text-right">1,800.00</td>
+          <td class="text-right">1,800.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">4</td>
+          <td>RMO (Resident Medical Officer) Daily Visit Charges (4 days @ ₹1,500)</td>
+          <td>Doctor Fees</td>
+          <td class="text-center">4</td>
+          <td class="text-right">1,500.00</td>
+          <td class="text-right">6,000.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">5</td>
+          <td>Treating Physician & Surgeon Daily Consultation Visits</td>
+          <td>Consultant Fees</td>
+          <td class="text-center">4</td>
+          <td class="text-right">4,500.00</td>
+          <td class="text-right">18,000.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">6</td>
+          <td>Operation Theatre & Laparoscopic Procedure Suite Charges</td>
+          <td>Surgery / OT</td>
+          <td class="text-center">1</td>
+          <td class="text-right">42,000.00</td>
+          <td class="text-right">42,000.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">7</td>
+          <td>Senior Anesthesiologist Professional Fee</td>
+          <td>Anesthesia</td>
+          <td class="text-center">1</td>
+          <td class="text-right">12,000.00</td>
+          <td class="text-right">12,000.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">8</td>
+          <td>Sterile Surgical Gloves (6 pairs billed separately in OT)</td>
+          <td>Consumables</td>
+          <td class="text-center">6</td>
+          <td class="text-right">400.00</td>
+          <td class="text-right">2,400.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">9</td>
+          <td>Attendant Food & Guest Meals (Special Cafeteria Diet)</td>
+          <td>Dietary</td>
+          <td class="text-center">1</td>
+          <td class="text-right">3,600.00</td>
+          <td class="text-right">3,600.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">10</td>
+          <td>Infection Control / Room Sanitization Surcharge</td>
+          <td>Overhead</td>
+          <td class="text-center">1</td>
+          <td class="text-right">4,500.00</td>
+          <td class="text-right">4,500.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">11</td>
+          <td>Patient Welcome Admission Kit (Toiletry & Personal Amenities)</td>
+          <td>Hospitality</td>
+          <td class="text-center">1</td>
+          <td class="text-right">1,200.00</td>
+          <td class="text-right">1,200.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">12</td>
+          <td>Prescription Inpatient Antibiotics, IV Fluids & Paracetamol Infusions</td>
+          <td>Pharmacy</td>
+          <td class="text-center">1</td>
+          <td class="text-right">16,500.00</td>
+          <td class="text-right">16,500.00</td>
+        </tr>
+        <tr>
+          <td class="text-center">13</td>
+          <td>Pathology Investigations (Dengue NS1 Antigen, Platelet Counts, CBC, LFT)</td>
+          <td>Laboratory</td>
+          <td class="text-center">1</td>
+          <td class="text-right">8,000.00</td>
+          <td class="text-right">8,000.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="totals-box">
+      <div class="totals-table">
+        <div>
+          <span>Subtotal Gross Amount:</span>
+          <strong>₹1,48,500.00</strong>
+        </div>
+        <div>
+          <span>Discount / Concession:</span>
+          <span>₹0.00</span>
+        </div>
+        <div>
+          <span>Tax / GST on Inpatient (Exempt):</span>
+          <span>₹0.00</span>
+        </div>
+        <div class="grand-total">
+          <span>NET PAYABLE BILL:</span>
+          <span>₹1,48,500.00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="notes-section">
+      <p><strong>Billing Disclosures & Declaration:</strong></p>
+      <p>1. This is a computer-generated final inpatient discharge invoice.</p>
+      <p>2. Consumables and medical administration billed in accordance with internal hospital tariff schedule.</p>
+      <p>3. Patient insurance cashless pre-authorization is subject to final approval and deductions by Medi Assist TPA.</p>
+    </div>
+
+    <div class="footer-signatures">
+      <div class="sign-box">Patient / Relative Signature</div>
+      <div class="sign-box">Billing Executive / Cashier</div>
+      <div class="sign-box">Medical Superintendent</div>
+    </div>
+  </div>
+
+</body>
+</html>

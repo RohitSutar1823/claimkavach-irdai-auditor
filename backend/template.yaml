@@ -1,0 +1,220 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  ClaimKavach - Indian Hospital Bill & TPA Insurance Claim Auditor
+  AWS Campus to Cloud Hackathon (Techfest, IIT Bombay)
+  100% Free Tier Friendly: API Gateway HTTP API, Lambda (Node.js 20.x), DynamoDB On-Demand, S3 (1-day TTL), Amazon Bedrock Nova Lite.
+
+Parameters:
+  Environment:
+    Type: String
+    Default: prod
+    AllowedValues:
+      - dev
+      - prod
+    Description: Deployment stage environment
+  AiProvider:
+    Type: String
+    Default: fallback
+    AllowedValues:
+      - bedrock
+      - fallback
+    Description: AI Provider for extraction (bedrock or fallback)
+  BedrockModelId:
+    Type: String
+    Default: us.amazon.nova-lite-v1:0
+    Description: Amazon Bedrock Foundation Model ID for multimodal extraction
+  BedrockRegion:
+    Type: String
+    Default: us-east-1
+    Description: AWS region where Amazon Nova Lite is enabled
+
+Globals:
+  Function:
+    Runtime: nodejs20.x
+    Timeout: 30
+    MemorySize: 512
+    Environment:
+      Variables:
+        NODE_OPTIONS: '--enable-source-maps'
+        AI_PROVIDER: !Ref AiProvider
+        BEDROCK_MODEL_ID: !Ref BedrockModelId
+        BEDROCK_REGION: !Ref BedrockRegion
+        S3_BUCKET_NAME: !Ref ClaimKavachDocumentsBucket
+        DYNAMODB_RULES_TABLE: !Ref ClaimKavachIrdaiRulesTable
+        DYNAMODB_AUDITS_TABLE: !Ref ClaimKavachAuditsTable
+
+Resources:
+  # ==========================================
+  # 1. API Gateway HTTP API (v2) with CORS
+  # ==========================================
+  ClaimKavachHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins:
+          - '*'
+        AllowMethods:
+          - GET
+          - POST
+          - PUT
+          - OPTIONS
+        AllowHeaders:
+          - Content-Type
+          - Authorization
+          - X-Requested-With
+        MaxAge: 600
+
+  # ==========================================
+  # 2. S3 Bucket with 1-Day Auto-Deletion Lifecycle
+  # ==========================================
+  ClaimKavachDocumentsBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      CorsConfiguration:
+        CorsRules:
+          - AllowedHeaders:
+              - '*'
+            AllowedMethods:
+              - GET
+              - PUT
+              - HEAD
+            AllowedOrigins:
+              - '*'
+            MaxAge: 3000
+      LifecycleConfiguration:
+        Rules:
+          - Id: AutoDeleteUploadedHospitalBillsAfter1Day
+            Status: Enabled
+            ExpirationInDays: 1
+
+  # ==========================================
+  # 3. Amazon DynamoDB Tables (Free Tier On-Demand)
+  # ==========================================
+  ClaimKavachIrdaiRulesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: ClaimKavach_IrdaiRules
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: id
+          KeyType: HASH
+
+  ClaimKavachAuditsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: ClaimKavach_Audits
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: auditId
+          AttributeType: S
+      KeySchema:
+        - AttributeName: auditId
+          KeyType: HASH
+      TimeToLiveSpecification:
+        AttributeName: ttl
+        Enabled: true
+
+  # ==========================================
+  # 4. Lambda Functions
+  # ==========================================
+  PresignUploadFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: src/handlers/presign.handler
+      Policies:
+        - S3WritePolicy:
+            BucketName: !Ref ClaimKavachDocumentsBucket
+      Events:
+        PresignRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ClaimKavachHttpApi
+            Path: /presign
+            Method: POST
+
+  AuditBillFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: src/handlers/audit.handler
+      Policies:
+        - S3ReadPolicy:
+            BucketName: !Ref ClaimKavachDocumentsBucket
+        - DynamoDBCrudPolicy:
+            TableName: !Ref ClaimKavachIrdaiRulesTable
+        - DynamoDBCrudPolicy:
+            TableName: !Ref ClaimKavachAuditsTable
+        - Statement:
+            - Effect: Allow
+              Action:
+                - bedrock:InvokeModel
+              Resource:
+                - 'arn:aws:bedrock:*::foundation-model/*'
+                - 'arn:aws:bedrock:*:*:inference-profile/*'
+      Events:
+        AuditRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ClaimKavachHttpApi
+            Path: /audit
+            Method: POST
+
+  GetAuditReportFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: src/handlers/getAudit.handler
+      Policies:
+        - DynamoDBReadPolicy:
+            TableName: !Ref ClaimKavachAuditsTable
+      Events:
+        GetAuditRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ClaimKavachHttpApi
+            Path: /audit/{id}
+            Method: GET
+
+  SeedRulesFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: src/handlers/seedRules.handler
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref ClaimKavachIrdaiRulesTable
+      Events:
+        SeedRulesRoute:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref ClaimKavachHttpApi
+            Path: /seed-rules
+            Method: POST
+
+Outputs:
+  HttpApiEndpoint:
+    Description: HTTP API Gateway Endpoint URL
+    Value: !Sub 'https://${ClaimKavachHttpApi}.execute-api.${AWS::Region}.amazonaws.com'
+  DocumentsBucketName:
+    Description: S3 Bucket Name for hospital bill uploads
+    Value: !Ref ClaimKavachDocumentsBucket
+  IrdaiRulesTableName:
+    Description: DynamoDB Table Name for IRDAI Non-Payable rules
+    Value: !Ref ClaimKavachIrdaiRulesTable
+  AuditsTableName:
+    Description: DynamoDB Table Name for audit summaries
+    Value: !Ref ClaimKavachAuditsTable

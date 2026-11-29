@@ -1,0 +1,422 @@
+[
+  {
+    "id": "IRDAI_L1_001",
+    "name": "Admission Kit / Welcome Kit",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["admission kit", "patient kit", "welcome kit", "admission package kit", "personal kit"],
+    "explanation": "Admission kits containing personal items (comb, toothbrush, thermometer, bag) are classified as optional non-payable personal comfort items under IRDAI Master Circular Annexure I, List I Item 1.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 1)",
+    "disputeAction": "Request hospital billing to remove optional welcome kit items or provide breakdown allowing patient waiver."
+  },
+  {
+    "id": "IRDAI_L1_002",
+    "name": "Baby Food / Infant Milk Formula",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["baby food", "infant formula", "lactogen", "nan pro", "infant milk"],
+    "explanation": "Baby food and infant formula are personal nutritional expenses not covered under basic hospitalization unless explicitly prescribed as special clinical enteral nutrition.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 2)",
+    "disputeAction": "Exclude unless treating pediatrician provides clinical justification of metabolic requirement."
+  },
+  {
+    "id": "IRDAI_L1_003",
+    "name": "Mineral Water / Bottled Water",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["mineral water", "packaged water", "aquafina", "kinley", "bisleri", "bottled water"],
+    "explanation": "Packaged drinking water is classified as an optional personal expense under IRDAI List I Item 14.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 14)",
+    "disputeAction": "Hospital must provide potable RO water as part of hospital room amenities without separate charge."
+  },
+  {
+    "id": "IRDAI_L1_004",
+    "name": "Attendant Food / Guest Meals",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["attendant food", "attendant diet", "guest meal", "visitor food", "attendant breakfast", "attendant dinner", "attendant lunch", "relative diet"],
+    "explanation": "Food and beverages served to patient relatives or attendants are personal expenses excluded under IRDAI List I Item 39.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 39)",
+    "disputeAction": "Only patient diet prescribed by hospital nutritionist is payable as part of room/inpatient charges."
+  },
+  {
+    "id": "IRDAI_L1_005",
+    "name": "Toiletries / Personal Hygiene Items",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["toiletries", "soap", "shampoo", "toothpaste", "toothbrush", "comb", "hair oil", "face wash", "body wash"],
+    "explanation": "Personal hygiene and grooming items are excluded under IRDAI List I Item 5.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 5)",
+    "disputeAction": "Remove separate toiletries charges billed to patient."
+  },
+  {
+    "id": "IRDAI_L1_006",
+    "name": "Diapers / Sanitary Pads (Routine)",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["adult diaper", "baby diaper", "pampers", "huggies", "sanitary pad", "whisper", "sanitary napkin"],
+    "explanation": "Routine diapers and sanitary pads are classified as non-medical personal items under IRDAI List I Item 24 unless medically essential during ICU/post-operative incontinence.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 24)",
+    "disputeAction": "Dispute if routine; provide physician certificate if necessitated by post-surgical incontinence."
+  },
+  {
+    "id": "IRDAI_L1_007",
+    "name": "Thermometer Charged Individually",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["thermometer", "digital thermometer", "mercury thermometer"],
+    "explanation": "Basic diagnostic equipment like thermometers are hospital capital equipment and must not be billed to the patient as a consumable under IRDAI List I Item 20.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 20)",
+    "disputeAction": "Request hospital billing to reverse single-use thermometer sale."
+  },
+  {
+    "id": "IRDAI_L1_008",
+    "name": "Slippers / Footwear",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["slippers", "chappal", "hospital footwear", "disposable slippers", "ot slippers"],
+    "explanation": "Hospital or room slippers are non-payable personal clothing under IRDAI List I Item 3.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 3)",
+    "disputeAction": "Exclude footwear billed under consumable heading."
+  },
+  {
+    "id": "IRDAI_L1_009",
+    "name": "Telephone / Television / Wi-Fi Charges",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["telephone charge", "tv charge", "television fee", "wifi charge", "internet charges"],
+    "explanation": "Telecommunications and entertainment services are personal expenses excluded under IRDAI List I Item 17.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 17)",
+    "disputeAction": "Strike off entertainment surcharges from the final discharge invoice."
+  },
+  {
+    "id": "IRDAI_L1_010",
+    "name": "Laundry / Personal Clothes Washing",
+    "list": "List I",
+    "category": "Non-Payable / Excluded",
+    "keywords": ["personal laundry", "clothes washing", "attendant laundry"],
+    "explanation": "Personal laundry for patient clothing or attendants is non-payable under IRDAI List I Item 12.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List I, Item 12)",
+    "disputeAction": "Distinguish between hospital bed linen (subsumed in room rent) and personal laundry."
+  },
+  {
+    "id": "IRDAI_L2_001",
+    "name": "RMO (Resident Medical Officer) Charges",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["rmo charge", "rmo visit", "resident medical officer", "resident doctor visit", "duty doctor charge", "house officer fee", "rmo daily visit"],
+    "explanation": "Resident Medical Officer / Duty Doctor charges are integral overheads of inpatient care and are explicitly subsumed into Room Charges under IRDAI List II Item 1. They CANNOT be billed separately when room rent is charged.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 1)",
+    "disputeAction": "Demand reversal of RMO/duty doctor charges since Room Rent has already been billed for the stay."
+  },
+  {
+    "id": "IRDAI_L2_002",
+    "name": "Nursing Charges Billed Separately",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["nursing charge", "nursing fee", "ward nursing", "general nursing care", "routine nursing", "daily nursing service"],
+    "explanation": "Routine nursing care is subsumed into the room rent under IRDAI List II Item 2. Only specialized 1-on-1 ICU/critical care nursing with physician orders may be billed separately.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 2)",
+    "disputeAction": "Dispute standalone routine nursing charges; cite IRDAI List II Item 2 mandating absorption into room tariff."
+  },
+  {
+    "id": "IRDAI_L2_003",
+    "name": "Housekeeping & Room Cleaning Charges",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["housekeeping", "room cleaning", "ward cleaning", "sanitation charge", "room service charge", "daily housekeeping"],
+    "explanation": "Housekeeping and room cleaning are core facility operations subsumed into Room Rent under IRDAI List II Item 3.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 3)",
+    "disputeAction": "Request hospital billing to immediately remove separate housekeeping line items."
+  },
+  {
+    "id": "IRDAI_L2_004",
+    "name": "Bio-Medical Waste Management (BMW) Fee",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["bio-medical waste", "biomedical waste", "bmw charge", "bio waste disposal", "waste management fee", "hazard waste"],
+    "explanation": "Bio-medical waste management is an institutional compliance overhead that is subsumed into Room Charges under IRDAI List II Item 4.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 4)",
+    "disputeAction": "Cite IRDAI List II Item 4 to remove biomedical waste disposal surcharges from patient bill."
+  },
+  {
+    "id": "IRDAI_L2_005",
+    "name": "Infection Control / Sanitization Surcharge",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["infection control", "sanitization charge", "room sanitization", "covid disinfection", "disinfection charge", "safety surcharge"],
+    "explanation": "Routine room sanitization and institutional infection control protocols are subsumed into the room charges under IRDAI List II Item 5.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 5)",
+    "disputeAction": "Refuse room sanitization surcharge as it is statutory institutional duty covered under room tariff."
+  },
+  {
+    "id": "IRDAI_L2_006",
+    "name": "Bed Linen & Hospital Bed Sheets",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["bed sheet", "bed linen", "pillow cover", "blanket charge", "linen change fee"],
+    "explanation": "Hospital bed linen and periodic changes are bundled into Room Charges under IRDAI List II Item 6.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 6)",
+    "disputeAction": "Instruct billing desk that bed linen cannot be invoiced separately from room rent."
+  },
+  {
+    "id": "IRDAI_L2_007",
+    "name": "Attendant Bed / Extra Cot Charges",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["attendant bed", "extra cot", "attendant couch", "attendant accommodation fee", "relative bed"],
+    "explanation": "In standard single private or twin sharing rooms, basic attendant couch/cot is subsumed into room package under IRDAI List II Item 8.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 8)",
+    "disputeAction": "Verify room category inclusions and dispute additional attendant bed fees."
+  },
+  {
+    "id": "IRDAI_L2_008",
+    "name": "Ward Boy / Patient Attendant Service Charges",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["ward boy charge", "ayah charge", "patient attendant fee", "attendant service charge", "stretcher bearer charge"],
+    "explanation": "Ward boy and auxiliary nursing staff are included in general room hospitality charges under IRDAI List II Item 9.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 9)",
+    "disputeAction": "Ask hospital to drop internal staff charges billed under service heads."
+  },
+  {
+    "id": "IRDAI_L2_009",
+    "name": "AC / Air Conditioning Surcharge",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["ac charge", "air condition charge", "air conditioner surcharge", "hvac fee"],
+    "explanation": "Air conditioning is part of the designated room category specification and subsumed into Room Rent under IRDAI List II Item 10.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 10)",
+    "disputeAction": "Ensure AC charge is not levied over and above the established room tariff."
+  },
+  {
+    "id": "IRDAI_L2_010",
+    "name": "Water / Electric Power Backup Surcharge",
+    "list": "List II",
+    "category": "Subsumed into Room Charges",
+    "keywords": ["generator charge", "power backup fee", "electricity surcharge", "water surcharge", "utility charge"],
+    "explanation": "Hospital utilities including generator backup and running water are core infrastructure costs subsumed into Room Charges under IRDAI List II Item 11.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List II, Item 11)",
+    "disputeAction": "Request immediate removal of utility/generator surcharges from invoice."
+  },
+  {
+    "id": "IRDAI_L3_001",
+    "name": "Sterile Surgical Gloves Billed Separately",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["sterile gloves", "surgical gloves", "examination gloves in ot", "operation gloves", "latex gloves ot"],
+    "explanation": "Standard sterile surgical gloves utilized by the operating surgical team are subsumed into OT / Procedure Charges under IRDAI List III Item 1. Only specialized microsurgical or customized high-cost gloves may be billed upon itemized proof.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 1)",
+    "disputeAction": "Contest surgical gloves charges as subsumed under the Operation Theatre & Surgeon procedure package."
+  },
+  {
+    "id": "IRDAI_L3_002",
+    "name": "OT Cotton / Gauze / Swabs / Bandages",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["ot cotton", "absorbent cotton", "gauze pack", "ot swabs", "surgical gauze", "gauze roll in ot", "abdominal swabs"],
+    "explanation": "Routine surgical gauze, swabs, and cotton roll used during procedures are subsumed into Procedure Charges under IRDAI List III Item 2.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 2)",
+    "disputeAction": "Subsume routine dressings and gauze under standard surgical package charges."
+  },
+  {
+    "id": "IRDAI_L3_003",
+    "name": "Surgical Blades & Scalpels",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["surgical blade", "scalpel", "bp blade", "disposable blade"],
+    "explanation": "Standard surgical cutting blades and scalpels are integral tools of the surgeon and subsumed into Procedure Charges under IRDAI List III Item 3.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 3)",
+    "disputeAction": "Dispute standalone surgical blade consumables on surgical invoices."
+  },
+  {
+    "id": "IRDAI_L3_004",
+    "name": "OT Scrub Suits / Surgical Gowns / Drapes",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["scrub suit", "surgical gown", "disposable gown ot", "ot drape", "surgical drape", "surgeon apron"],
+    "explanation": "Sterile gowns, surgeon scrub suits, and patient surgical drapes are subsumed into OT and Procedure Charges under IRDAI List III Item 4.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 4)",
+    "disputeAction": "Demand that protective OT clothing be bundled into Operation Theatre charges."
+  },
+  {
+    "id": "IRDAI_L3_005",
+    "name": "Surgical Caps & Face Masks in OT",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["surgical cap", "bouffant cap", "ot cap", "surgical mask", "3 ply mask ot", "n95 in ot"],
+    "explanation": "Basic surgical head caps and masks worn by OT personnel are subsumed into Procedure Charges under IRDAI List III Item 5.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 5)",
+    "disputeAction": "Remove separate surgical cap and mask line items billed during surgical admission."
+  },
+  {
+    "id": "IRDAI_L3_006",
+    "name": "Antiseptic Lotion / Betadine / Savlon in OT",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["betadine solution", "savlon", "povidone iodine in ot", "antiseptic solution ot", "skin prep solution", "chlorhexidine ot"],
+    "explanation": "Topical antiseptic solutions used for pre-surgical patient preparation are subsumed into Procedure Charges under IRDAI List III Item 6.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 6)",
+    "disputeAction": "Dispute separate pharmacy billing for standard OT prep antiseptics."
+  },
+  {
+    "id": "IRDAI_L3_007",
+    "name": "OT Tray Setup & Instrument Sterilization",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["instrument sterilization", "ot tray charge", "autoclave fee", "cssd charge", "sterilization fee"],
+    "explanation": "Central Sterile Services Department (CSSD) and autoclave instrument sterilization are subsumed into OT Charges under IRDAI List III Item 7.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 7)",
+    "disputeAction": "CSSD instrument sterilization is a core OT component; separate invoicing violates IRDAI rules."
+  },
+  {
+    "id": "IRDAI_L3_008",
+    "name": "OT Cleaning & Fumigation Surcharge",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["ot cleaning", "ot fumigation", "ot sanitization", "theatre decontamination"],
+    "explanation": "Operation theatre sanitization and decontamination between surgeries are subsumed into OT charges under IRDAI List III Item 8.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 8)",
+    "disputeAction": "Reject OT fumigation surcharges as standard operating theatre package component."
+  },
+  {
+    "id": "IRDAI_L3_009",
+    "name": "Syringes & Needles for OT Anesthesia Prep",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["disposable syringe ot", "hypodermic needle ot", "anesthesia syringe", "ot injection syringe"],
+    "explanation": "Standard disposable syringes used in OT during induction and anesthesia prep are subsumed into Procedure Charges under IRDAI List III Item 9.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 9)",
+    "disputeAction": "Verify that bulk disposable syringes billed under OT code are subsumed into procedure."
+  },
+  {
+    "id": "IRDAI_L3_010",
+    "name": "Cautery Plate / Monopolar Cable Grounding",
+    "list": "List III",
+    "category": "Subsumed into Procedure Charges",
+    "keywords": ["cautery plate", "esum plate", "grounding pad", "electrocautery pad"],
+    "explanation": "Electrosurgical diathermy grounding plates are part of OT equipment utility and subsumed into Procedure Charges under IRDAI List III Item 10.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List III, Item 10)",
+    "disputeAction": "Challenge separate charges for patient grounding plates during surgery."
+  },
+  {
+    "id": "IRDAI_L4_001",
+    "name": "Admission Charges / Registration Fee",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["admission fee", "admission charge", "registration fee", "registration charge", "inpatient registration", "entry fee", "hospital admission process fee"],
+    "explanation": "Administrative admission charges and patient file registration fees are subsumed into the general Cost of Treatment under IRDAI List IV Item 1 and cannot be billed separately.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 1)",
+    "disputeAction": "Request hospital billing desk to cancel separate admission/registration fees as per IRDAI List IV Item 1."
+  },
+  {
+    "id": "IRDAI_L4_002",
+    "name": "Medical Records / Documentation Fee",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["medical records charge", "medical records fee", "documentation charge", "documentation fee", "mrd documentation", "file charges", "mrd fee", "case sheet fee", "record maintenance fee"],
+    "explanation": "Maintenance of electronic medical records (EMR) or physical charts is a statutory duty subsumed into Treatment Costs under IRDAI List IV Item 2.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 2)",
+    "disputeAction": "Dispute MRD / case sheet documentation surcharges; hospital must maintain records under clinical guidelines."
+  },
+  {
+    "id": "IRDAI_L4_003",
+    "name": "Discharge Summary Preparation Fee",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["discharge summary charge", "discharge processing fee", "discharge certificate fee", "discharge fee"],
+    "explanation": "Preparation of a comprehensive discharge summary is an ethical and regulatory obligation subsumed into Cost of Treatment under IRDAI List IV Item 3.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 3)",
+    "disputeAction": "Hospital cannot levy administrative fee for generating a discharge summary card."
+  },
+  {
+    "id": "IRDAI_L4_004",
+    "name": "TPA / Insurance Desk Processing Surcharge",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["tpa charge", "tpa processing fee", "tpa desk", "insurance coordination charge", "insurance coordination", "insurance handling fee", "insurance handling", "tpa coordination", "cashless desk", "cashless processing fee", "tpa service fee"],
+    "explanation": "Hospitals entering network agreements with TPAs/insurers are prohibited from passing third-party administrative or cashless desk handling fees onto patients under IRDAI List IV Item 4.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 4)",
+    "disputeAction": "Demand total reversal of TPA desk processing charges; network agreements explicitly disallow patient-side surcharges."
+  },
+  {
+    "id": "IRDAI_L4_005",
+    "name": "Hospital Administrative Overhead / Surcharge",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["administrative charge", "admin overhead", "hospital service fee", "general administration fee"],
+    "explanation": "General administrative overheads are operational expenses subsumed into Cost of Treatment under IRDAI List IV Item 5.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 5)",
+    "disputeAction": "Contest unitemized admin surcharges; cite IRDAI prohibition against non-clinical overhead fees."
+  },
+  {
+    "id": "IRDAI_L4_006",
+    "name": "Routine Specimen Containers (Urine / Stool)",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["urine container", "stool container", "sputum cup", "specimen bottle", "sample container"],
+    "explanation": "Standard collection containers for routine lab tests are subsumed into the pathology test tariff under IRDAI List IV Item 6.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 6)",
+    "disputeAction": "Reverse sample container fees when diagnostic tests have already been invoiced."
+  },
+  {
+    "id": "IRDAI_L4_007",
+    "name": "ID Card / Patient Wristband Charges",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["patient id band", "barcode wristband", "patient tag", "hospital id card"],
+    "explanation": "Patient safety identification wristbands are essential clinical safety protocol items subsumed into Cost of Treatment under IRDAI List IV Item 7.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 7)",
+    "disputeAction": "Strike off patient wristband charges from the miscellaneous section."
+  },
+  {
+    "id": "IRDAI_L4_008",
+    "name": "Emergency Room (ER) / Triage Surcharge",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["er surcharge", "casualty surcharge", "emergency admission fee", "triage charge"],
+    "explanation": "Routine administrative triage fees during emergency room evaluation are subsumed into emergency consultation/treatment under IRDAI List IV Item 8.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 8)",
+    "disputeAction": "Ensure emergency admission is not double-billed through both consultation and administrative triage."
+  },
+  {
+    "id": "IRDAI_L4_009",
+    "name": "Phlebotomy / Blood Sample Collection Charges",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["blood collection charge", "sample collection fee", "phlebotomy fee", "vacutainer needle charge"],
+    "explanation": "Blood drawing and standard collection needles are subsumed into the respective Pathology / Investigation costs under IRDAI List IV Item 9.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 9)",
+    "disputeAction": "Sample collection fees cannot be billed over and above individual laboratory test charges."
+  },
+  {
+    "id": "IRDAI_L4_010",
+    "name": "Intravenous (IV) Cannula Dressing & Prep",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["cannula dressing", "tegaderm for iv", "iv fixation strip", "micropore for iv"],
+    "explanation": "Routine adhesive fixation dressings for IV cannulas are subsumed into nursing/treatment procedures under IRDAI List IV Item 10.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 10)",
+    "disputeAction": "Request integration of basic IV dressings into nursing and IV administration charges."
+  },
+  {
+    "id": "IRDAI_L4_011",
+    "name": "Sterile Water for Injection / Dilution",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["sterile water for injection", "dilution water ampoule", "water for injection 10ml"],
+    "explanation": "Sterile diluent water necessary to reconstitute intravenous antibiotics is subsumed into the medication administration under IRDAI List IV Item 11.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 11)",
+    "disputeAction": "Exclude recurring water-for-injection ampoules billed as separate consumables."
+  },
+  {
+    "id": "IRDAI_L4_012",
+    "name": "Computerized Billing / Invoice Generation Surcharge",
+    "list": "List IV",
+    "category": "Subsumed into Cost of Treatment",
+    "keywords": ["billing charge", "computer charge", "stationery fee", "invoice processing fee"],
+    "explanation": "Stationery and computer system costs for generating an invoice are operational overheads strictly subsumed under IRDAI List IV Item 12.",
+    "legalReference": "IRDAI Master Circular (Annexure I, List IV, Item 12)",
+    "disputeAction": "Stationery and invoice generation charges are prohibited from patient invoicing."
+  }
+]

@@ -19,7 +19,7 @@ Project Information:
 - Description: Indian Hospital Bill & TPA Insurance Claim Deductions Auditor
 - Live Production App: https://prod.d17hrm0fnssbqy.amplifyapp.com
 - Live API Endpoint: https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com
-- GitHub Repository: https://github.com/RohitSutar1823/ClaimKavach
+- GitHub Repository: https://github.com/RohitSutar1823/claimkavach-irdai-auditor
 
 Important Portal Reminder:
 - Before final submission, ensure you have completed the "Team Management" step

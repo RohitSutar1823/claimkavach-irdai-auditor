@@ -19,7 +19,7 @@ AWS Builder Center Alias: rohitsutar1823
    https://prod.d17hrm0fnssbqy.amplifyapp.com/samples/sample_mumbai_hospital_bill.html
 
 4. GITHUB REPOSITORY:
-   https://github.com/RohitSutar1823/ClaimKavach
+   https://github.com/RohitSutar1823/claimkavach-irdai-auditor
 
 5. LIVE ENDPOINTS SMOKE TEST REFERENCE:
    - POST /audit (Case A: Mumbai Multi-Specialty Laparoscopy):

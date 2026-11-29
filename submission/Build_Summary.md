@@ -14,7 +14,7 @@
 - **AWS Account ID:** `480805756150`
 - **Live Production Web App (AWS Amplify):** [https://prod.d17hrm0fnssbqy.amplifyapp.com](https://prod.d17hrm0fnssbqy.amplifyapp.com)
 - **Live API Gateway HTTP API v2:** `https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com`
-- **GitHub Repository:** [https://github.com/RohitSutar1823/ClaimKavach](https://github.com/RohitSutar1823/ClaimKavach)
+- **GitHub Repository:** [https://github.com/RohitSutar1823/claimkavach-irdai-auditor](https://github.com/RohitSutar1823/claimkavach-irdai-auditor)
 
 ---
 

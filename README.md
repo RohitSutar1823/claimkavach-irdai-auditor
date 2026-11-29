@@ -1,4 +1,4 @@
-# ClaimKavach (क्लेम कवच) 🛡️
+# ClaimKavach🛡️
 ### Indian Hospital Bill & TPA Insurance Claim Deductions Auditor
 **AWS Campus to Cloud Hackathon | Techfest, IIT Bombay**
 

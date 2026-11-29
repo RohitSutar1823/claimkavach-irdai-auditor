@@ -9,6 +9,7 @@ build/
 .aws-sam/
 backend/packaged.yaml
 *.zip
+*.mp4
 
 # Environment & Credentials (NEVER commit secrets)
 .env

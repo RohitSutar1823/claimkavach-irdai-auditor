@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:06,744
+Namaste! Imagine your loved one is ready for hospital discharge after a 4-day stay.
+
+2
+00:00:06,744 --> 00:00:13,488
+The bill is ₹1,48,500 — yet the billing desk demands ₹56,000 out-of-pocket.
+
+3
+00:00:13,488 --> 00:00:20,232
+Hospitals unbundle IRDAI non-payables like gloves, RMO, and admission fees.
+
+4
+00:00:20,232 --> 00:00:26,976
+Exceeding a room rent cap triggers a hidden 33.3% proportionate cut across surgery & doctor fees.
+
+5
+00:00:26,976 --> 00:00:33,720
+We built ClaimKavach (क्लेम कवच) to stop discharge-day overcharges.
+
+6
+00:00:34,220 --> 00:00:42,818
+1-Click Synthetic Demos let judges test the full pipeline in under 2 seconds.
+
+7
+00:00:42,818 --> 00:00:51,416
+AWS Lambda audits every line item against 42 IRDAI Master Circular rules in DynamoDB.
+
+8
+00:00:51,416 --> 00:01:00,014
+Zero-hallucination design: deterministic code calculates every single rupee.
+
+9
+00:01:00,014 --> 00:01:08,612
+Flags ₹22,000 in direct IRDAI non-payables + ₹34,000 room rent exposure = ₹56,000 at risk.
+
+10
+00:01:09,112 --> 00:01:14,864
+Every line item is classified: Red (Non-Payable), Amber (Proportionate Risk), Green (Payable).
+
+11
+00:01:14,864 --> 00:01:20,616
+Cites exact IRDAI Annexure I Lists I, II, III, and IV for each overcharge.
+
+12
+00:01:20,616 --> 00:01:26,368
+Interactive filters help families pinpoint exactly what to question.
+
+13
+00:01:26,868 --> 00:01:34,224
+Multilingual Patient Explainer: English, हिन्दी (Hindi), and मराठी (Marathi).
+
+14
+00:01:34,224 --> 00:01:41,580
+Translates dense TPA jargon into an instant 3-step action plan for the billing counter.
+
+15
+00:01:42,080 --> 00:01:47,344
+One-click Dispute Toolkit generates ready-to-send legal letters.
+
+16
+00:01:47,344 --> 00:01:52,608
+Tab 1: Hospital Billing Clarification citing IRDAI Master Circular 194.
+
+17
+00:01:52,608 --> 00:01:57,872
+Tab 2: Formal TPA Grievance & Insurance Ombudsman Draft (Copy or Download .txt).
+
+18
+00:01:58,372 --> 00:02:05,076
+Case B (Bengaluru Cardiac Claim — ₹2,85,000): Clean state reset with zero stale data.
+
+19
+00:02:05,076 --> 00:02:11,780
+Flags ₹25,100 in unbundled OT drapes, sterilization, TPA fees & duplicate lab charges.
+
+20
+00:02:11,780 --> 00:02:18,484
+Supports real PDF/Image drag-and-drop uploads via short-lived S3 presigned URLs.
+
+21
+00:02:18,984 --> 00:02:27,496
+100% AWS Free Tier Serverless Architecture in us-east-1 (Zero-Spend Budget Active).
+
+22
+00:02:27,496 --> 00:02:36,008
+AWS Amplify • API Gateway • Lambda • DynamoDB (42 Rules) • S3 (24h Auto-Purge) • Bedrock Nova Lite.
+
+23
+00:02:36,008 --> 00:02:44,520
+DPDP Act 2023 Compliant • 100% Synthetic Demo Data • ClaimKavach (क्लेम कवच).

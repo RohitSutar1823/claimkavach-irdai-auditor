@@ -1,0 +1,31 @@
+================================================================================
+ClaimKavach (क्लेम कवच) — Live Production Links & Cloud Endpoints
+AWS Campus to Cloud Hackathon | Techfest, IIT Bombay
+================================================================================
+
+Team ID: TM-7B4C01C563F
+Competition ID: AWS-8E407217C8DA
+Team Name: CloudPulse
+Team Leader: Rohit Sutar (rohit1823sutar@gmail.com)
+AWS Builder Center Alias: rohitsutar1823
+
+1. LIVE WEB APPLICATION (AWS Amplify):
+   https://prod.d17hrm0fnssbqy.amplifyapp.com
+
+2. LIVE BACKEND API GATEWAY (HTTP API v2 with CORS):
+   https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com
+
+3. LIVE PRINTABLE SAMPLE INVOICE (For Live Drag-and-Drop Video Demo):
+   https://prod.d17hrm0fnssbqy.amplifyapp.com/samples/sample_mumbai_hospital_bill.html
+
+4. GITHUB REPOSITORY:
+   https://github.com/RohitSutar1823/ClaimKavach
+
+5. LIVE ENDPOINTS SMOKE TEST REFERENCE:
+   - POST /audit (Case A: Mumbai Multi-Specialty Laparoscopy):
+     Calculates ₹22,000 IRDAI non-payables + ₹34,000 Room Rent proportionate exposure (Total: ₹56,000 at risk)
+   - POST /audit (Case B: Bengaluru Cardiac Cashless):
+     Calculates ₹25,100 unbundled items (₹0 room rent penalty)
+   - POST /presign: Generates short-lived presigned S3 PUT URL (5 MB limit, 300s TTL)
+   - GET /audit/{id}: Fetches persistent anonymized report from DynamoDB ClaimKavach_Audits table
+================================================================================

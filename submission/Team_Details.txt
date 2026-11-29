@@ -1,0 +1,28 @@
+================================================================================
+AWS Campus to Cloud Hackathon — Team Identification & Registration Details
+Techfest, IIT Bombay | Round 1 Submission
+================================================================================
+
+Competition Name: AWS Campus to Cloud Hackathon
+Competition ID: AWS-8E407217C8DA
+Team Name: CloudPulse
+Team ID: TM-7B4C01C563F
+
+Team Leader Details:
+- Name: Rohit Sutar
+- Email: rohit1823sutar@gmail.com
+- AWS Builder Center Profile Alias: rohitsutar1823
+- GitHub Profile: https://github.com/RohitSutar1823
+
+Project Information:
+- Project Name: ClaimKavach (क्लेम कवच)
+- Description: Indian Hospital Bill & TPA Insurance Claim Deductions Auditor
+- Live Production App: https://prod.d17hrm0fnssbqy.amplifyapp.com
+- Live API Endpoint: https://5v5rgbv3dc.execute-api.us-east-1.amazonaws.com
+- GitHub Repository: https://github.com/RohitSutar1823/ClaimKavach
+
+Important Portal Reminder:
+- Before final submission, ensure you have completed the "Team Management" step
+  on the Techfest / competition portal to confirm all team members are locked.
+- Set Google Drive folder permissions to: "Anyone with the link can view".
+================================================================================
